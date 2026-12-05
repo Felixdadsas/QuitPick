@@ -1,0 +1,445 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A9650000000000000000012C /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A96500000000000000000064 /* AppModel.swift */; };
+		A9650000000000000000012D /* AppRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A96500000000000000000065 /* AppRowView.swift */; };
+		A9650000000000000000012E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A96500000000000000000066 /* Assets.xcassets */; };
+		A9650000000000000000012F /* InfoPlist.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = A96500000000000000000068 /* InfoPlist.xcstrings */; };
+		A96500000000000000000130 /* KeepListStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A96500000000000000000069 /* KeepListStore.swift */; };
+		A96500000000000000000131 /* KeepListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9650000000000000000006A /* KeepListView.swift */; };
+		A96500000000000000000132 /* L10n.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9650000000000000000006B /* L10n.swift */; };
+		A96500000000000000000133 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = A9650000000000000000006C /* Localizable.xcstrings */; };
+		A96500000000000000000134 /* MemoryProbe.c in Sources */ = {isa = PBXBuildFile; fileRef = A9650000000000000000006D /* MemoryProbe.c */; };
+		A96500000000000000000135 /* MemoryStats.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9650000000000000000006F /* MemoryStats.swift */; };
+		A96500000000000000000136 /* PanelView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A96500000000000000000070 /* PanelView.swift */; };
+		A96500000000000000000137 /* PreviewSupport.swift in Sources */ = {isa = PBXBuildFile; fileRef = A96500000000000000000071 /* PreviewSupport.swift */; };
+		A96500000000000000000138 /* QuitPickApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A96500000000000000000073 /* QuitPickApp.swift */; };
+		A96500000000000000000139 /* RunningApps.swift in Sources */ = {isa = PBXBuildFile; fileRef = A96500000000000000000074 /* RunningApps.swift */; };
+		A9650000000000000000013A /* AppListBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = A96500000000000000000075 /* AppListBuilder.swift */; };
+		A9650000000000000000013B /* ByteFormatting.swift in Sources */ = {isa = PBXBuildFile; fileRef = A96500000000000000000076 /* ByteFormatting.swift */; };
+		A9650000000000000000013C /* Eligibility.swift in Sources */ = {isa = PBXBuildFile; fileRef = A96500000000000000000077 /* Eligibility.swift */; };
+		A9650000000000000000013D /* KeepList.swift in Sources */ = {isa = PBXBuildFile; fileRef = A96500000000000000000078 /* KeepList.swift */; };
+		A9650000000000000000013E /* PressureLevel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A96500000000000000000079 /* PressureLevel.swift */; };
+		A9650000000000000000013F /* Selection.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9650000000000000000007A /* Selection.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A96500000000000000000064 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		A96500000000000000000065 /* AppRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppRowView.swift; sourceTree = "<group>"; };
+		A96500000000000000000066 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A96500000000000000000067 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A96500000000000000000068 /* InfoPlist.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = InfoPlist.xcstrings; sourceTree = "<group>"; };
+		A96500000000000000000069 /* KeepListStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeepListStore.swift; sourceTree = "<group>"; };
+		A9650000000000000000006A /* KeepListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeepListView.swift; sourceTree = "<group>"; };
+		A9650000000000000000006B /* L10n.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = L10n.swift; sourceTree = "<group>"; };
+		A9650000000000000000006C /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
+		A9650000000000000000006D /* MemoryProbe.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = MemoryProbe.c; sourceTree = "<group>"; };
+		A9650000000000000000006E /* MemoryProbe.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = MemoryProbe.h; sourceTree = "<group>"; };
+		A9650000000000000000006F /* MemoryStats.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MemoryStats.swift; sourceTree = "<group>"; };
+		A96500000000000000000070 /* PanelView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PanelView.swift; sourceTree = "<group>"; };
+		A96500000000000000000071 /* PreviewSupport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreviewSupport.swift; sourceTree = "<group>"; };
+		A96500000000000000000072 /* QuitPick-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = QuitPick-Bridging-Header.h; sourceTree = "<group>"; };
+		A96500000000000000000073 /* QuitPickApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuitPickApp.swift; sourceTree = "<group>"; };
+		A96500000000000000000074 /* RunningApps.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RunningApps.swift; sourceTree = "<group>"; };
+		A96500000000000000000075 /* AppListBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppListBuilder.swift; sourceTree = "<group>"; };
+		A96500000000000000000076 /* ByteFormatting.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ByteFormatting.swift; sourceTree = "<group>"; };
+		A96500000000000000000077 /* Eligibility.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Eligibility.swift; sourceTree = "<group>"; };
+		A96500000000000000000078 /* KeepList.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeepList.swift; sourceTree = "<group>"; };
+		A96500000000000000000079 /* PressureLevel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PressureLevel.swift; sourceTree = "<group>"; };
+		A9650000000000000000007A /* Selection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Selection.swift; sourceTree = "<group>"; };
+		A96500000000000000000011 /* Package.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Package.swift; sourceTree = "<group>"; };
+		A96500000000000000000010 /* QuitPick.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = QuitPick.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A96500000000000000000004 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A9650000000000000000000D /* QuitPick */ = {
+			isa = PBXGroup;
+			children = (
+				A96500000000000000000064 /* AppModel.swift */,
+				A96500000000000000000065 /* AppRowView.swift */,
+				A96500000000000000000066 /* Assets.xcassets */,
+				A96500000000000000000067 /* Info.plist */,
+				A96500000000000000000068 /* InfoPlist.xcstrings */,
+				A96500000000000000000069 /* KeepListStore.swift */,
+				A9650000000000000000006A /* KeepListView.swift */,
+				A9650000000000000000006B /* L10n.swift */,
+				A9650000000000000000006C /* Localizable.xcstrings */,
+				A9650000000000000000006D /* MemoryProbe.c */,
+				A9650000000000000000006E /* MemoryProbe.h */,
+				A9650000000000000000006F /* MemoryStats.swift */,
+				A96500000000000000000070 /* PanelView.swift */,
+				A96500000000000000000071 /* PreviewSupport.swift */,
+				A96500000000000000000072 /* QuitPick-Bridging-Header.h */,
+				A96500000000000000000073 /* QuitPickApp.swift */,
+				A96500000000000000000074 /* RunningApps.swift */,
+			);
+			path = QuitPick;
+			sourceTree = "<group>";
+		};
+		A9650000000000000000000E /* QuitPickCore */ = {
+			isa = PBXGroup;
+			children = (
+				A96500000000000000000075 /* AppListBuilder.swift */,
+				A96500000000000000000076 /* ByteFormatting.swift */,
+				A96500000000000000000077 /* Eligibility.swift */,
+				A96500000000000000000078 /* KeepList.swift */,
+				A96500000000000000000079 /* PressureLevel.swift */,
+				A9650000000000000000007A /* Selection.swift */,
+			);
+			name = QuitPickCore;
+			path = "Sources/QuitPickCore";
+			sourceTree = "<group>";
+		};
+		A9650000000000000000000C = {
+			isa = PBXGroup;
+			children = (
+				A96500000000000000000011 /* Package.swift */,
+				A9650000000000000000000D /* QuitPick */,
+				A9650000000000000000000E /* QuitPickCore */,
+				A9650000000000000000000F /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A9650000000000000000000F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A96500000000000000000010 /* QuitPick.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A96500000000000000000002 /* QuitPick */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A96500000000000000000007 /* Build configuration list for PBXNativeTarget "QuitPick" */;
+			buildPhases = (
+				A96500000000000000000003 /* Sources */,
+				A96500000000000000000004 /* Frameworks */,
+				A96500000000000000000005 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = QuitPick;
+			productName = QuitPick;
+			productReference = A96500000000000000000010 /* QuitPick.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A96500000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					A96500000000000000000002 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = A96500000000000000000006 /* Build configuration list for PBXProject "QuitPick" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				"zh-Hans",
+				"zh-Hant",
+			);
+			mainGroup = A9650000000000000000000C;
+			productRefGroup = A9650000000000000000000F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A96500000000000000000002 /* QuitPick */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A96500000000000000000005 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A9650000000000000000012E /* Assets.xcassets */,
+				A9650000000000000000012F /* InfoPlist.xcstrings */,
+				A96500000000000000000133 /* Localizable.xcstrings */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A96500000000000000000003 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A9650000000000000000012C /* AppModel.swift */,
+				A9650000000000000000012D /* AppRowView.swift */,
+				A96500000000000000000130 /* KeepListStore.swift */,
+				A96500000000000000000131 /* KeepListView.swift */,
+				A96500000000000000000132 /* L10n.swift */,
+				A96500000000000000000134 /* MemoryProbe.c */,
+				A96500000000000000000135 /* MemoryStats.swift */,
+				A96500000000000000000136 /* PanelView.swift */,
+				A96500000000000000000137 /* PreviewSupport.swift */,
+				A96500000000000000000138 /* QuitPickApp.swift */,
+				A96500000000000000000139 /* RunningApps.swift */,
+				A9650000000000000000013A /* AppListBuilder.swift */,
+				A9650000000000000000013B /* ByteFormatting.swift */,
+				A9650000000000000000013C /* Eligibility.swift */,
+				A9650000000000000000013D /* KeepList.swift */,
+				A9650000000000000000013E /* PressureLevel.swift */,
+				A9650000000000000000013F /* Selection.swift */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		A96500000000000000000008 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		A96500000000000000000009 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				ONLY_ACTIVE_ARCH = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+		A9650000000000000000000A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				CODE_SIGNING_REQUIRED = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = NO;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = QuitPick/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.quitpick.mac;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SUPPORTED_PLATFORMS = macosx;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_OBJC_BRIDGING_HEADER = QuitPick/QuitPick-Bridging-Header.h;
+				SWIFT_VERSION = 5.0;
+
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		A9650000000000000000000B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				CODE_SIGNING_REQUIRED = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = NO;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = QuitPick/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.quitpick.mac;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SUPPORTED_PLATFORMS = macosx;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_OBJC_BRIDGING_HEADER = QuitPick/QuitPick-Bridging-Header.h;
+				SWIFT_VERSION = 5.0;
+
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A96500000000000000000006 /* Build configuration list for PBXProject "QuitPick" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A96500000000000000000008 /* Debug */,
+				A96500000000000000000009 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A96500000000000000000007 /* Build configuration list for PBXNativeTarget "QuitPick" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A9650000000000000000000A /* Debug */,
+				A9650000000000000000000B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A96500000000000000000001 /* Project object */;
+}
